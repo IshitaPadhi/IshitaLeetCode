@@ -8,7 +8,7 @@ class MedianFinder {
        maxheap=new PriorityQueue<>((a,b)->b-a); //dec order
     }
     
-    public void addNum(int num) {
+    public void addNum(int num) {//TC is O(n) a
         //first add the number in maxheap
         maxheap.offer(num);
         //we need to check if maxheap ka largest element is <= minheap ka smallest element so we are checking if this is getting violated
@@ -27,7 +27,7 @@ class MedianFinder {
         }
     }
     
-    public double findMedian() {
+    public double findMedian() { //time complexity is O(1) in peek operation in heaps
         if(maxheap.size()>minheap.size()){
             return maxheap.peek();
         }else if(minheap.size()>maxheap.size()){
