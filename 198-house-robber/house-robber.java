@@ -15,7 +15,7 @@
 //         return dp[n-1];
 //     }
 // }
- class Solution {
+ class Solution {//O(n) is tc and we optimised the space complexity by using only 2 variables o(1)
  public int rob(int[] nums) {
     int var1=0; //dp[i-1]
     int var2=0; //dp[i-2]
